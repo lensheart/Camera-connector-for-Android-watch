@@ -21,33 +21,33 @@ http://www.apache.org/licenses/
 已发行股份，或(iii)该实体的实益所有权。
 
 “您”(或“您的”)是指个人或法人实体
-      exercising permissions granted by this License.
+行使本许可证授予的权限。
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
+“来源”表应指进行修改的首选格式，
+包括但不限于软件源代码、文档
+源文件和配置文件。
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
+“目标”形式是指由机械产生的任何形式
+源表单的转换或翻译，包括
+不限于编译的目标代码、生成的文档、
+以及转换为其他媒体类型。
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+“作品”系指原创作品，无论是源或源
+对象形式，根据许可证提供，如
+包括在作品中或附加在作品中的版权通知
+(以下附录中提供了一个示例)。
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
+“衍生作品”是指任何作品，无论是源作品还是对象作品
+以工程为基础(或衍生自工程)，且
+编辑性修订、注释、阐述或其他修改
+整体代表原创作品。
+衍生作品不包括剩余的作品
+可与的接口分离，或仅链接(或通过名称绑定)到的接口，
+作品及其衍生作品。
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
+“贡献”是指任何署名作品，包括
+工程的原始版本以及任何修改或添加
+该作品或其衍生作品，故意
       submitted to Licensor for inclusion in the Work by the copyright owner
       or by an individual or Legal Entity authorized to submit on behalf of
       the copyright owner. For the purposes of this definition, "submitted"
